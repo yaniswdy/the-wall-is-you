@@ -1,4 +1,4 @@
-# The Wall is You 🐉
+# The Wall is You 
 
 Jeu de réflexion en Python où **vous êtes le donjon**. Un aventurier veut vaincre tous les dragons qui s'y cachent : vous ne le contrôlez pas, vous faites pivoter les salles pour lui ouvrir (ou lui fermer) le chemin.
 
